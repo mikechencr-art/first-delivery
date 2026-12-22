@@ -1,0 +1,8 @@
+archive,run_id,kind,policy,district,seed,build,frames,sim_s,images,interventions,pickups,delivered,crashes,end,bytes,sha256
+sessions/first-delivery-20261206-071453-s346-bot-courier.zip,20261206-071453-s346-bot-courier,scripted,courier,jingan,346,0ed450b,2700,90.0,2699,4,1,1,4,time,307144662,2f19b933cfe625e6a072072c1f1f2ca76f91d52826fbc93924829c0960bd1614
+sessions/first-delivery-20261206-214803-s603-bot-cautious.zip,20261206-214803-s603-bot-cautious,scripted,cautious,midtown,603,7a0f04a,7200,240.0,0,8,1,0,27,time,4051277,7fb87cc3e92f5d67dea79edb890c4fe62910bbf28281a0717825202c9eb4a326
+sessions/first-delivery-20261206-214822-s603-bot-steady.zip,20261206-214822-s603-bot-steady,scripted,steady,midtown,603,7a0f04a,7200,240.0,0,8,1,0,29,time,3944175,20ba4ea6b274aab8f633b4bab05b9217281b3c7cec449686675ef408f9cbba38
+sessions/first-delivery-20261206-214842-s603-bot-hurried.zip,20261206-214842-s603-bot-hurried,scripted,hurried,midtown,603,7a0f04a,7200,240.0,0,8,1,0,31,time,4122372,05762d73f68f4ca96ec657982ec0f8ea330c1479f5167419242c043354dae323
+sessions/first-delivery-20261206-214902-s603-bot-reckless.zip,20261206-214902-s603-bot-reckless,scripted,reckless,midtown,603,7a0f04a,7200,240.0,0,8,0,0,31,time,3968423,4a8ce881c3020b9839965a729793c15afb5aa7889274e19bf31ded62d307044f
+sessions/first-delivery-20261206-214921-s603-bot-wanderer.zip,20261206-214921-s603-bot-wanderer,scripted,wanderer,midtown,603,7a0f04a,7200,240.0,0,8,0,0,26,time,3878551,6d9858d49d5f71470fbb233d417b7b32948bcb99c076c7f8f5a24b40cb5c4418
+sessions/first-delivery-20261206-215228-s605-bot-reckless.zip,20261206-215228-s605-bot-reckless,scripted,reckless,midtown,605,7a0f04a,7085,236.17,0,8,1,1,9,shift_over,3539318,7aa383163afb08c635391516796050a657c931ef63c33cbfc521b5d7b8fe77ed

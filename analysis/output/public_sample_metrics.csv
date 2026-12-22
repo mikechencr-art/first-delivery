@@ -1,0 +1,8 @@
+run_id,kind,policy,district,frames,sim_minutes,distance_m,distance_per_sim_min,abs_speed_integral_m,velocity_integral_m,moving_forward_share,forward_speed_while_moving,steering_share,steering_changes_per_min,braking_share,lean_p90_deg,crash_starts_per_min,wheel_locks_per_min,collected,delivered
+20261206-071453-s346-bot-courier,scripted,courier,jingan,2700,1.5,167.8,111.8,166.3,166.7,0.527,3.45,0.712,178.0,0.22,31.4,2.67,6.0,True,True
+20261206-214803-s603-bot-cautious,scripted,cautious,midtown,7200,4.0,369.1,92.3,366.9,367.2,0.48,3.05,0.915,202.0,0.232,24.2,6.75,8.0,True,False
+20261206-214822-s603-bot-steady,scripted,steady,midtown,7200,4.0,335.0,83.8,329.1,329.5,0.444,2.98,0.958,209.8,0.225,26.2,7.25,5.5,True,False
+20261206-214842-s603-bot-hurried,scripted,hurried,midtown,7200,4.0,338.9,84.7,335.9,336.5,0.392,3.4,0.938,202.5,0.227,24.3,7.75,2.0,True,False
+20261206-214902-s603-bot-reckless,scripted,reckless,midtown,7200,4.0,270.6,67.7,269.1,269.7,0.371,2.82,0.95,229.2,0.233,25.0,7.75,2.5,False,False
+20261206-214921-s603-bot-wanderer,scripted,wanderer,midtown,7200,4.0,223.3,55.8,220.2,220.6,0.417,1.99,0.902,169.5,0.264,22.9,6.5,4.0,False,False
+20261206-215228-s605-bot-reckless,scripted,reckless,midtown,7085,3.936,741.1,188.3,729.7,730.3,0.777,3.94,0.949,294.7,0.191,31.3,2.29,15.5,True,True

@@ -1,0 +1,59 @@
+{
+ "source": "Aggregates computed on 2026-12-17 from the full pilot dataset (86 sessions recorded 2026-12-06; not all public). Per-session values are not published.",
+ "definitions": "See docs/METHODS.md. Distance: sum of horizontal displacement between consecutive frames outside crashes, per simulated minute (frames/1800). Moving forward: forward speed > 0.5 m/s.",
+ "human_midtown": {
+  "n_sessions": 13,
+  "distance_per_sim_min_m": {
+   "median": 309.746,
+   "min": 190.025,
+   "max": 408.304,
+   "q1": 259.099,
+   "q3": 346.654
+  },
+  "moving_forward_share": {
+   "median": 0.806,
+   "min": 0.626,
+   "max": 0.914,
+   "q1": 0.707,
+   "q3": 0.861
+  },
+  "crash_starts_per_min": {
+   "median": 1.827,
+   "min": 0.321,
+   "max": 2.5,
+   "q1": 1.032,
+   "q3": 2.299
+  },
+  "delivered": 9,
+  "collected": 13,
+  "n_players": 5
+ },
+ "scripted_midtown_sweep": {
+  "n_sessions": 40,
+  "distance_per_sim_min_m": {
+   "median": 63.313,
+   "min": 4.425,
+   "max": 204.6,
+   "q1": 31.212,
+   "q3": 94.825
+  },
+  "moving_forward_share": {
+   "median": 0.362,
+   "min": 0.026,
+   "max": 0.802,
+   "q1": 0.135,
+   "q3": 0.476
+  },
+  "crash_starts_per_min": {
+   "median": 3.125,
+   "min": 0.0,
+   "max": 8.5,
+   "q1": 1.062,
+   "q3": 6.75
+  },
+  "delivered": 1,
+  "collected": 15,
+  "n_seeds": 8,
+  "policies": 5
+ }
+}
