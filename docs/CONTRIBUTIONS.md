@@ -9,7 +9,7 @@ First Delivery is an independently initiated, AI-assisted project by Mike Chen, 
 | Area | Contribution |
 |---|---|
 | Game engine, city, rendering, assets, the delivery mode's base | **Michel Guo** (Shanghai Flight): 362 of the 403 commits in the game's history are his |
-| Concept, research questions, requirements (Game Guidelines, Nov 23, 2026), choice of districts, experiments and cohorts, running the human sessions, playing, reviewing outputs and decisions on what to claim | **Mike Chen** |
+| Concept, research direction, requirements (Game Guidelines, Nov 23, 2026), choice of districts, experiments and cohorts, running the human sessions, playing, reviewing outputs and decisions on what to claim | **Mike Chen** |
 | Context Engine data schema that the archives follow (Data Schema & Adapter Spec v0.1, Dec 5, 2026) | A First Input collaborator |
 | Data-run recorder, scripted policies, interventions, scooter physics, Midtown district, schema export, replay and capture tools (game repository, Dec 5–7, 2026) | **Claude** (AI coding agent), directed and reviewed by Mike Chen: 39 commits authored by Claude, one authored as "Mike Chen (via Claude)", and Mike's merge of the pacing fix |
 | Model-pilot harness (screenshots to a model, keys to the game) | Claude, directed by Mike Chen; run on Mike's computer with his API accounts |
