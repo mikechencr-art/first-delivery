@@ -35,7 +35,7 @@ def main() -> int:
     tot = {k: sum(r[k] for r in rows) for k in ("frames", "images", "interventions", "pickups", "delivered", "crashes", "bytes")}
     tot.update(sessions=len(rows), scripted=sum(r["kind"] == "scripted" for r in rows),
                human=sum(r["kind"] == "human" for r in rows), simulated_minutes=round(tot["frames"] / 30 / 60, 2))
-    doc = {"dataset": "First Delivery data sample", "version": args.version, "recorded": "2026-12-06",
+    doc = {"dataset": "First Delivery sessions", "version": args.version, "recorded": "2026-12-06",
            "format": "firstinput.datarun v1 (Context Engine schema 0.1.0)", "totals": tot, "sessions": rows}
     (root / "manifest.json").write_text(json.dumps(doc, indent=1, ensure_ascii=False) + "\n")
     with open(root / "manifest.csv", "w", newline="") as f:

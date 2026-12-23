@@ -3,7 +3,7 @@ MIT License
 Copyright (c) 2026 Mike Chen
 
 This licence covers the software in this repository (first_delivery.py, verify_sample.py, analysis/, tools/, tests/ and
-examples/quickstart.ipynb). It does not cover the data sample, the example session archive in examples/data/, the images
+examples/quickstart.ipynb). It does not cover the recorded data in examples/data/, data/ and analysis/, the images
 in assets/, or the First Delivery game. Their terms are described in docs/LICENSING.md and NOTICE.md.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated

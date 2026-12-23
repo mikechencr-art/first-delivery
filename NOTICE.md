@@ -2,7 +2,7 @@
 
 **First Delivery** is a fork of Shanghai Flight. Built on the work of Michel Guo.
 
-The data sample was recorded with First Delivery on December 6, 2026. No licence is granted for the data yet: all rights are reserved and terms will be published later (see `docs/LICENSING.md` in the repository). You may view and download it; for other uses, please ask. Contact: Mike Chen, mike.chen@stern.nyu.edu.
+The recordings included here (one example session and the counterfactual runs) were made with First Delivery in December 2026. No licence is granted for them: all rights are reserved (see `docs/LICENSING.md`). Contact: Mike Chen, mike.chen@stern.nyu.edu.
 
 ## Third-party data in the environment
 

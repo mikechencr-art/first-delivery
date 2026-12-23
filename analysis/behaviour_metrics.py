@@ -2,8 +2,8 @@
 
     python analysis/behaviour_metrics.py sessions/*.zip --csv metrics.csv --hazards-csv hazards.csv
 
-These are the definitions used in the working paper (December 2026). On the public sample they reproduce the values for
-the public sessions; the paper's cohort medians need the full 86-session dataset, which is not public.
+These are the definitions used in the working paper (December 2026). On individual archives they reproduce the per-session values;
+the paper's cohort medians need the full 86-session dataset, which is not public.
 """
 from __future__ import annotations
 

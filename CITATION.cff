@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite it as below."
-title: "First Delivery: a controllable urban simulation environment and action-conditioned dataset"
+title: "First Delivery: a controllable urban simulation environment for action-conditioned data"
 authors:
   - family-names: Chen
     given-names: Mike

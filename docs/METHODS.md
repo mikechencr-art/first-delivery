@@ -1,6 +1,6 @@
 # Methods: metric definitions and statistics
 
-Definitions used in the working paper and in `analysis/`. Code: `analysis/behaviour_metrics.py` (riding metrics and hazard approaches) and `analysis/model_pilot_stats.py` (model-pilot statistics). Both run on the public sample; the paper's cohort medians also need the full pilot dataset, which is not public.
+Definitions used in the working paper and in `analysis/`. Code: `analysis/behaviour_metrics.py` (riding metrics and hazard approaches) and `analysis/model_pilot_stats.py` (model-pilot statistics). The first runs on any session archive, including the example; the second on the included round summaries. The paper's cohort medians also need the full pilot dataset, which is not public.
 
 ## Unit of analysis
 
@@ -14,7 +14,7 @@ Human sessions are not independent observations of different people: in the pilo
 |---|---|
 | Distance | Sum of horizontal displacement √(Δx² + Δz²) between consecutive frames, skipping any step that starts or ends during a crash (`crash` ≠ 0, when the ragdoll moves the rider). Reverse travel counts. Time off the scooter outside a crash, and frames after an early round end, do not exist in the record. |
 | Distance per simulated minute | Distance ÷ simulated minutes |
-| Alternative distance estimators | Sum of |`speed`| ÷ 30, and sum of √(`vx`² + `vz`²) ÷ 30, both reported in `analysis/output/public_sample_metrics.csv` for reconciliation. They differ from the position-based distance where crashes move the rider and where speed is signed |
+| Alternative distance estimators | Sum of |`speed`| ÷ 30, and sum of √(`vx`² + `vz`²) ÷ 30, both reported in `analysis/output/seven_sessions_metrics.csv` for reconciliation. They differ from the position-based distance where crashes move the rider and where speed is signed |
 | Moving forward | Frames with signed forward `speed` > 0.5 m/s. Reversing does not count |
 | Forward speed while moving | Mean `speed` over moving-forward frames |
 | Steering | Humans: A, D, ← or → held (value +1, −1 or 0). Scripted: `stickX` rounded to one decimal; non-zero counts as steering (a dead zone of 0.05) |

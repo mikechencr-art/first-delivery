@@ -1,6 +1,6 @@
 # Licensing, provenance and attribution
 
-**Status (December 22, 2026): no licence is granted for the data sample yet. All rights are reserved, and terms will be published later.** You may view and download it; for any other use, please ask (mike.chen@stern.nyu.edu). Nothing here is legal advice. This document separates the three things that need separate terms, records where each part comes from, and lists the open questions.
+**Status (December 22, 2026): the pilot dataset is not public, and no licence is granted for the recordings included in this repository. All rights are reserved.** Nothing here is legal advice. This document separates the three things that need separate terms, and records where each part comes from.
 
 ## 1. Software in this repository
 
@@ -10,9 +10,9 @@
 
 First Delivery is a fork of **Shanghai Flight by Michel Guo**. On December 6, 2026, Michel Guo granted First Input and its successors, in writing, a perpetual, irrevocable, worldwide, royalty-free, non-exclusive licence to use, modify, distribute and commercialise the Shanghai Flight code and assets and anything built from them, including recording gameplay data and using it to train AI models, with the credit "Built on the work of Michel Guo". The grant excludes third-party material (open map data, fonts, music, libraries), which keeps its own licences. The game's source and the written grant are in the game's own repository; they are not published here.
 
-## 3. The data sample
+## 3. The recordings
 
-The session archives are recordings made with that game. They contain:
+The example session in `examples/data/`, the counterfactual runs in `data/counterfactual/` and the images in `assets/` come from recordings made with that game. They contain:
 
 | Content | Origin | Terms that may attach |
 |---|---|---|
@@ -23,12 +23,7 @@ The session archives are recordings made with that game. They contain:
 | Street-furniture placement in Shanghai (affects the Jing'an images) | Mapillary | **CC BY-SA 4.0**: attribution; share-alike for adapted material |
 | Lettering on in-world signs in images | Raleway, Instrument Serif, Noto Serif, Zhuque Fangsong | SIL Open Font License 1.1 (rendered images are generally not restricted) |
 
-## 4. Open questions before choosing data terms
-
-1. **Share-alike.** If the sample is a Derivative Database of OpenStreetMap, or the Jing'an images are adapted Mapillary material, any eventual licence must be compatible with ODbL 1.0 or CC BY-SA 4.0 respectively. A non-commercial or ask-first licence may conflict with them. Options: ODbL for the tabular data with CC BY-SA 4.0 for images; dropping the Jing'an images; or advice on whether the recordings are Produced Works.
-2. **Human recordings** are not in this release. They will be added only with each player's written permission.
-
-## 5. Required credits (whatever licence is chosen)
+## 4. Required credits
 
 - "Built on the work of Michel Guo."
 - "Map data © OpenStreetMap contributors, available under the Open Database License (ODbL)."

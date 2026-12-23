@@ -10,7 +10,7 @@ venv/
 .DS_Store
 ._*
 __MACOSX/
-# full data lives in the GitHub Release, not in git
+# session data is not public
 sessions/
 release/
 *.zip

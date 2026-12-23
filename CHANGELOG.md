@@ -1,13 +1,11 @@
 # Changelog
 
-## 0.2.0 code / v0.1.0 data — December 22, 2026
+## 0.2.0 (December 22, 2026)
 
-First public-facing version of the repository, built from the December 2026 external sample.
+First public-facing version of the repository.
 
 ### Data
-- Public sample v0.1.0 holds the **7 scripted sessions** of the draft sample, unchanged byte for byte (SHA-256 in `docs/SHA256SUMS-v0.1.0.txt`). The 2 human sessions are withheld until each player's permission for public distribution is confirmed.
-- Manifest rebuilt from the archives by `tools/build_manifest.py`; adds `bytes` and `sha256`; drops player and video columns.
-- Release asset `first-delivery-sample-v0.1.0.zip` built reproducibly (stored zip, fixed timestamps) by `tools/make_release.py`, with `SHA256SUMS`. No `__MACOSX`, `.DS_Store` or resource-fork entries.
+- The pilot dataset is not public. The repository includes one example session and the counterfactual runs. The data sample planned as release v0.1.0 was withdrawn before any data file was attached.
 
 ### Loader (`first_delivery.py` 0.2.0)
 - `Session` is a context manager with `close()`; clear errors for a missing file, a non-zip, a missing member or bad JSON (`SessionFormatError`).
@@ -16,7 +14,7 @@ First public-facing version of the repository, built from the December 2026 exte
 - Command line returns a non-zero exit status on failure.
 
 ### New
-- `verify_sample.py`: validates a whole sample against its manifest and totals. (The brief referred to an existing `verify_sample.py`; none was found in the project folders, so it was written new.)
+- `verify_sample.py`: validates a folder of archives against its manifest and totals.
 - `tests/`: 14 pytest tests, including corrupted-archive and manifest-drift cases. Passed in fresh virtual environments on Python 3.9 and 3.13.
 - `analysis/`: riding metrics and hazard-approach rules (`behaviour_metrics.py`), exact model-pilot statistics (`model_pilot_stats.py`), counterfactual divergence export, figure generation.
 - `examples/quickstart.ipynb` and one example session.
@@ -27,9 +25,8 @@ First public-facing version of the repository, built from the December 2026 exte
 - The exact page scripts used to remove the intervention and to replay A's inputs are in `tools/counterfactual/`.
 - New `analysis/counterfactual_compare.py`: first-difference frames per column group, per-frame distances, a check against the December 7 samples, and per-frame comparison of nearby-vehicle records (shared vehicles had identical positions in every run).
 
-### Working paper (revised December 21)
+### Working paper (revised December 22)
 - Placeholder on participants removed; human recordings stated as not publicly released.
-- Data terms: none granted yet (all rights reserved), stated in NOTICE, README and LICENSING.
 - Counterfactual conclusion corrected: rider state unchanged until contact; camera state (and so the hash) diverged 0.5 s earlier.
 - Endpoint labelled 239.8 s (frame 7,194).
 - Archived December 17 repeat and its scripts described and cited.

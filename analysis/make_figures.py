@@ -1,8 +1,8 @@
 """Regenerate every figure in assets/ from recorded data.
 
-    python analysis/make_figures.py --sample path/to/first-delivery-sample-v0.1.0
+    python analysis/make_figures.py --sample path/to/sessions-folder
 
-Inputs: the public sample's archives (courier session 071453 and the seed-603/605 sessions), and three small files in
+Inputs: seven session archives, not public (courier session 071453 and the seed-603/605 sessions), and three small files in
 analysis/data/ (the Midtown cohort aggregates and the December 7 counterfactual samples) and the December 17 counterfactual
 runs in data/counterfactual/. Every number drawn comes from those files; nothing is simulated or typed in.
 """
@@ -242,14 +242,14 @@ def fig_cohorts(out: Path) -> None:
     axes[1].xaxis.set_major_formatter(matplotlib.ticker.PercentFormatter(1.0))
     title(fig, f"Midtown: human and scripted riding (delivered: human {H['delivered']} of {H['n_sessions']}, scripted {S['delivered']} of {S['n_sessions']})",
           "Dot: median · thick bar: middle half · thin line: range. Descriptive only: different seeds, keyboard vs analog control,\n"
-          "and repeated sessions per player. Computed from the full pilot dataset; human sessions are not in the public sample.")
+          "and repeated sessions per player. Computed from the full pilot dataset; the dataset is not public.")
     fig.savefig(out)
     plt.close(fig)
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sample", required=True, help="folder with sessions/ (the public sample)")
+    ap.add_argument("--sample", required=True, help="folder with sessions/ (not public)")
     ap.add_argument("--out", default=str(ROOT / "assets"))
     args = ap.parse_args()
     sample, out = Path(args.sample), Path(args.out)

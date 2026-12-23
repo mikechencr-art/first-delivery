@@ -1,4 +1,4 @@
-"""Verify a First Delivery data sample: every archive, every frame, and the manifest against the data.
+"""Verify a folder of First Delivery session archives: every archive, every frame, and the manifest against the data.
 
     python verify_sample.py path/to/sample            # the folder holding manifest.json and sessions/
     python verify_sample.py path/to/sample --json report.json --decode-images

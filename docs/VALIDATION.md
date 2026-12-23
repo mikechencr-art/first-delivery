@@ -1,14 +1,14 @@
-# Validation of the data sample (v0.1.0, checked December 17, 2026)
+# Validation of seven recorded sessions (checked December 17, 2026)
 
-Every check below is run by `verify_sample.py` (and, per session, `Session.validate()` in `first_delivery.py`). Reproduce with:
+Every check below is run by `verify_sample.py` (and, per session, `Session.validate()` in `first_delivery.py`). The archives are not public, except session 214822 in `examples/data/`, which you can check with:
 
 ```sh
-python verify_sample.py path/to/first-delivery-sample-v0.1.0 --decode-images --json report.json
+python first_delivery.py examples/data/first-delivery-20261206-214822-s603-bot-steady.zip
 ```
 
 ## Result
 
-All checks passed on all seven archives. The full machine-readable report is `analysis/output/validation_v0.1.0.json`.
+All checks passed on all seven archives. The full machine-readable report is `analysis/output/validation_seven_sessions.json`.
 
 | Session | Frames | Images | Interventions | Pickups | Deliveries | Crash starts | End |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -46,11 +46,11 @@ What the checks cannot show: the state hash is over full-precision state, so it 
 
 | Claim | Status |
 |---|---|
-| 9 sessions, 53,015 frames, 2,699 images, 65 interventions, 29.5 simulated minutes (draft sample with two human sessions) | Confirmed exactly (29.45 min). The two human sessions also pass every check above; they are withheld from v0.1.0 until permission is confirmed |
+| 9 sessions, 53,015 frames, 2,699 images, 65 interventions, 29.5 simulated minutes (draft sample with two human sessions) | Confirmed exactly (29.45 min). The two human sessions also pass every check above |
 | Courier: 392 vehicle IDs, up to 55 vehicles in one frame | Confirmed, counting road vehicles only |
 | Frames with an entity within 10 m (draft README example) | 2,533 with the draft filter (anything but pedestrians, which also counts crash bodies); **2,463** counting road vehicles only. The example now filters by type |
 | "Frame-indexed RGB for every frame" | Incorrect: 2,699 of 2,700. Corrected |
-| Human screen videos "with the interface the player saw" | Incorrect: the videos show the game canvas without the interface overlay. Corrected (videos withheld from v0.1.0) |
+| Human screen videos "with the interface the player saw" | Incorrect: the videos show the game canvas without the interface overlay. Corrected |
 | "400 to 900 m apart along the roads" | Incorrect: 400–900 m is the straight-line target range, with a fallback; seed 603's door is 356 m from the shop. Corrected |
 | Builds paced "10 to 15% faster than real time" | Not supported by the saved logs. Removed |
 | Physics "checked against published figures" | No record of such a check. Removed |
@@ -58,4 +58,4 @@ What the checks cannot show: the state hash is over full-precision state, so it 
 
 ## Clean-environment test
 
-On December 17 the repository was installed into new virtual environments with `pip install -e ".[dev]"` on Python 3.13 and Python 3.9. On both, the test suite passed, the loader's command line validated the example session, and `first-delivery-verify` passed on the assembled v0.1.0 sample. The quickstart notebook was executed end to end with nbclient.
+On December 17 the repository was installed into new virtual environments with `pip install -e ".[dev]"` on Python 3.13 and Python 3.9. On both, the test suite passed, the loader's command line validated the example session, and `first-delivery-verify` passed on the seven sessions. The quickstart notebook was executed end to end with nbclient.

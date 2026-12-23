@@ -1,8 +1,8 @@
 # First Delivery data: format and schema
 
-This document describes the session archives in the data sample (format `firstinput.datarun` v1, Context Engine schema 0.1.0). The repository README has the overview; [METHODS.md](METHODS.md) defines the derived metrics; [VALIDATION.md](VALIDATION.md) reports the checks run on the release.
+This document describes the session archives recorded by First Delivery (format `firstinput.datarun` v1, Context Engine schema 0.1.0). The repository README has the overview; [METHODS.md](METHODS.md) defines the derived metrics; [VALIDATION.md](VALIDATION.md) reports the checks run on seven of them. The pilot dataset is not public; one session is included in `examples/data/`.
 
-## 1. The public sample (v0.1.0)
+## 1. The seven sessions described here
 
 | | |
 |---|---|
@@ -14,19 +14,19 @@ This document describes the session archives in the data sample (format `firstin
 | Builds | `0ed450b` (session `071453`), `7a0f04a` (the other six) |
 | Recorded | December 6, 2026 |
 
-| Archive (`sessions/first-delivery-…`) | Policy | District, seed | Length | Why it is included |
+| Archive (`sessions/first-delivery-…`) | Policy | District, seed | Length | Notes |
 |---|---|---|---|---|
 | `20261206-071453-s346-bot-courier` | courier (test policy) | Jing'an, 346 | 90 s | Frame-indexed RGB images; heavy traffic during a programmed surge (392 vehicle IDs, up to 55 vehicles within 60 m in one frame); one delivery |
 | `20261206-214803-s603-bot-cautious` | cautious | Midtown, 603 | 240 s | Five driving styles on one seed and scenario |
-| `20261206-214822-s603-bot-steady` | steady | Midtown, 603 | 240 s | ″ (also shipped in the repository as the runnable example) |
+| `20261206-214822-s603-bot-steady` | steady | Midtown, 603 | 240 s | ″ (**included** in `examples/data/`) |
 | `20261206-214842-s603-bot-hurried` | hurried | Midtown, 603 | 240 s | ″ |
 | `20261206-214902-s603-bot-reckless` | reckless | Midtown, 603 | 240 s | ″ |
 | `20261206-214921-s603-bot-wanderer` | wanderer | Midtown, 603 | 240 s | ″ |
 | `20261206-215228-s605-bot-reckless` | reckless | Midtown, 605 | 236 s | The only delivery among the 40 scripted runs of the Midtown sweep |
 
-The sample was drawn from a pilot collection of 86 sessions (58 scripted, 28 human from eight players). Human sessions are not in this release: see [LICENSING.md](LICENSING.md).
+They come from a pilot collection of 86 sessions (58 scripted, 28 human from eight players).
 
-`manifest.csv` and `manifest.json` give, per archive: run ID, kind, policy, district, seed, build, frames, simulated seconds, images, interventions, pickups, deliveries, crash starts, end reason, byte size and SHA-256. Every value is recomputed from the archives by `tools/build_manifest.py`, and `verify_sample.py` checks them.
+`tools/build_manifest.py` writes a manifest for a folder of archives, giving per archive: run ID, kind, policy, district, seed, build, frames, simulated seconds, images, interventions, pickups, deliveries, crash starts, end reason, byte size and SHA-256. Every value is recomputed from the archives, and `verify_sample.py` checks them.
 
 ## 2. Archive layout
 
@@ -76,9 +76,9 @@ Each archive unpacks to one folder named after the run:
 
 Three action spaces exist across First Delivery recordings and should not be mixed without care:
 
-- **Scripted policies** (this sample): continuous stick values from a rule-based controller. Their parameters are in `run.json` → `player.plan` and their logged decisions (for example "stuck: backing out 1.2 s") in `player.decisions` and `bot` events.
-- **Human players** (not in this release): binary key states from a keyboard.
-- **Model-controlled rounds** (the December 7 pilot; not in this release): a model asks for keys to be held for a requested duration; the harness re-asserts held keys every 150 ms, and a newer reply can cut a hold short, so the requested duration is not the realised one.
+- **Scripted policies** (the sessions described here): continuous stick values from a rule-based controller. Their parameters are in `run.json` → `player.plan` and their logged decisions (for example "stuck: backing out 1.2 s") in `player.decisions` and `bot` events.
+- **Human players** (not included here): binary key states from a keyboard.
+- **Model-controlled rounds** (the December 7 pilot; not included here): a model asks for keys to be held for a requested duration; the harness re-asserts held keys every 150 ms, and a newer reply can cut a hold short, so the requested duration is not the realised one.
 
 `schema/frames.jsonl` repeats the action as `action.discrete` (keys held) and `action.continuous` (stick, throttle, mouse).
 
